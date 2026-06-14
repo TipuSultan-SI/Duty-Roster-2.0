@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hind Siliguri", "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: "Hind Siliguri", "Noto Sans Bengali", sans-serif;
+  background-color: #f8fafc;
+  color: #1a202c;
+  min-height: 100vh;
+}
+
+/* Formatted printable tables */
+.roster-table th, .roster-table td {
+  border: 1px solid #cbd5e1;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 10px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .print-page-1 {
+    page-break-after: always !important;
+    height: auto !important;
+    min-height: 297mm !important;
+    padding: 6mm !important;
+    box-sizing: border-box !important;
+  }
+
+  .print-page-2 {
+    page-break-after: avoid !important;
+    page-break-before: always !important;
+    height: auto !important;
+    min-height: 297mm !important;
+    padding: 6mm !important;
+    box-sizing: border-box !important;
+  }
+
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+
+  th, td {
+    border: 1px solid #000000 !important;
+    color: #000000 !important;
+    padding: 3px 5px !important;
+    font-size: 9px !important;
+  }
+
+  .text-xs {
+    font-size: 8px !important;
+  }
+  .text-sm {
+    font-size: 9px !important;
+  }
+}
+

@@ -1,0 +1,8 @@
+{
+  "name": "Shyampur Model Thana Duty Roster 2.0",
+  "description": "Automated and editable duty roster system for DMP Shyampur Model Thana with 2-page bulletin-board print layouts, automatic conflict-free generation, leave warning rules, and Excel/DOCX/PDF exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
